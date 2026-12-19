@@ -4,7 +4,21 @@ Dirección IP: etiqueta numérica de un dispositivo conectado a internet. Cuatro
 
 \subsection{Estación y Punto de Acceso WiFi}
 
-\paragraph{Estación WiFi}
+\paragraph{\textbf{Estación WiFi}}
 Se conecta a una red existente, como el router, con su IP local, con la otros dispositivos en la misma red se pueden conectar a la ESP32. Como está conectado a internet, se puede solicitar datos de internet.
 
-\paragraph{Punto de Acceso}
+\paragraph{\textbf{Punto de Acceso}}
+La ESP genera y controla su propia red WiFi, pero pierde el acceso a internet
+
+\subsection{Comunicación Cliente Servidor}
+
+\paragraph{\textbf{HTTP Polling}}
+El cliente hace polling al servidor buscando nueva información, el servidor solo manda información cuando el cliente pide.
+
+\paragraph{\textbf{Web Server}}
+
+El ESP se conecta al router vía WiFi y se comporta como un servidor web, al ngresar desde un navegador en un dispositivo conectado a la misma red, la IP de la placa (una solicitud HTTP), esta responde con lo que tenga programado a hacer ante una solicitud HTTP. Esto puede ser un valor, una lectura de sensor o una página web completa.
+
+\subsection{Web Server}
+
+Voy a controlar el LED integrado a través de un servidor web. El LED es un RGB direccionable, tiene un solo pin, 
